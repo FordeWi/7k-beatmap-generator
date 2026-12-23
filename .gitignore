@@ -1,0 +1,48 @@
+# Python and .venv
+
+pycache/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+.env
+*.egg-info/
+dist/
+build/
+
+# Datasets and Processed Data
+
+training_data/
+processed_data/
+htdemucs/
+*.npz
+*.npy
+
+# Audio and Beatmap Archives
+
+*.mp3
+*.wav
+*.ogg
+*.flac
+*.m4a
+*.osz
+
+# Model Checkpoints
+
+models/
+*.pth
+*.pt
+*.ckpt
+
+# Generated Beatmaps
+
+*_AI_Generated.osu
+
+# Assorted Clutter
+
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
